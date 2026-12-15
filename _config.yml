@@ -1,0 +1,24 @@
+title: dell1144 的博客
+description: 在这里记录我的文章与笔记。
+author: dell1144
+lang: zh-CN
+timezone: Asia/Shanghai
+
+# GitHub Pages 用户站点的地址（仓库名为 dell1144/dell1144）
+url: "https://dell1144.github.io"
+baseurl: ""
+
+theme: minima
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+minima:
+  date_format: "%Y-%m-%d"
+
+# 顶栏显示页面
+header_pages:
+  - about.md
