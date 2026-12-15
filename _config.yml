@@ -4,8 +4,8 @@ author: dell1144
 lang: zh-CN
 timezone: Asia/Shanghai
 
-# 仓库名是 dell1144/dell1144，不是 <用户名>.github.io，因此是“项目站点”，
-# 访问路径为 https://dell1144.github.io/dell1144/
+# 仓库名是 <用户名>.github.io，因此是“项目站点”，
+# 访问路径为 https://dell1144.github.io/
 url: "https://dell1144.github.io"
 baseurl: ""
 
